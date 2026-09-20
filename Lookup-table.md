@@ -1,6 +1,6 @@
 ## Globals:
 * GameManager - manages top level game flow, stores data that needs to persists outside of matches
-* * error_thrown - signal, emitted when an error should appear on screen for the player
+  * error_thrown - signal, emitted when an error should appear on screen for the player
 * TurnManager - keeps track of who's turn is it now, emits signals for every phase, needs to know when to move on to the next phase
 
 ## Game Specific Terms:
